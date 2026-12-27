@@ -19,4 +19,11 @@ jobs:
       - if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" social-media-studio.zip --verify-tag --generate-notes
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            if ! gh release view "$GITHUB_REF_NAME" --json assets --jq '.assets[].name' | grep -Fxq social-media-studio.zip; then
+              gh release upload "$GITHUB_REF_NAME" social-media-studio.zip
+            fi
+          else
+            gh release create "$GITHUB_REF_NAME" social-media-studio.zip --verify-tag --generate-notes
+          fi
