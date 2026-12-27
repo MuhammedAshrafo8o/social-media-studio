@@ -1,6 +1,6 @@
 ---
 name: social-media-studio
-description: Plan, design, produce and evaluate social media campaigns for multiple brands in Arabic and English. Use for social posts, carousels, reels, advertising creative, content calendars, captions, art direction, and social performance reviews, including منشورات وسوشيال ميديا وخطط محتوى. Skip unrelated graphic design and general translation.
+description: Plan, design, produce and evaluate social media campaigns for multiple brands in Arabic and English. Use for social posts, carousels, reels, advertising creative, bilingual typography, color palettes, commercial image prompts, social design critique and redesign, content calendars, captions, art direction, and social performance reviews, including منشورات وسوشيال ميديا وخطط محتوى. Skip unrelated graphic design and general translation.
 ---
 
 # Social media studio
@@ -14,6 +14,8 @@ Match the size of the response to the request. For a caption deliver the caption
 5. Apply references/review.md before handoff. Distinguish draft, checked and client-approved work. Deliver links to files, final copy separated from production notes, material assumptions and outstanding checks. Only publish, schedule, contact people or spend money with explicit authorization covering that action and account.
 
 ## Routing
+- For static designs, typography and color use references/type-color.md and scripts/contrast.py. For commercial photography, luxury, real estate, restaurants, automotive ads or AI imagery read references/commercial.md. For visual inspiration and benchmarks use references/library.md.
+- For every designed asset or redesign run references/critique.md before final review. Correct visible issues in a new version. Respect critique-only requests.
 - For designed posts, reusable layouts and carousels read references/design.md before production. Use templates/master.md for recurring series, templates/cards.csv for sequences and scripts/proof.py for offline PNG review. For bilingual visuals also read references/channels.md.
 - Research, planning, calendars, experiments and reporting → references/strategy.md and templates/calendar.csv.
 - Writing, localization, placement adaptation and short video → references/channels.md.

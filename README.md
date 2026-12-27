@@ -30,6 +30,17 @@ Fictional Clay Club demonstration • [Arabic HTML](examples/ar.html) · [Englis
 - Strategy, creative direction, RTL typography, short video planning, performance reporting and quality checks
 - Optional [HTML to PNG exporter](social-media-studio/references/production.md) requiring Python, Playwright and a compatible browser. Canva, Figma, image and video production depend on available tools.
 
+## Commercial design in 1.2
+
+- [Arabic and English type pairings, palettes and contrast repair](social-media-studio/references/type-color.md)
+- [Photography plans, ad concepts and image prompts](social-media-studio/references/commercial.md) for fragrance, property, restaurants and cars
+- [Four creative studies with original exercises](social-media-studio/references/library.md)
+- [Critique and revision workflow](social-media-studio/references/critique.md)
+
+Try “Create a bilingual fragrance campaign for a fictional label. Compare two visual concepts, choose one, design a 4:5 cover, then inspect and correct the rendered result. Include the photography prompt.”
+
+Automatic color repair applies to simple HTML masters using the documented tokens. Broader revisions depend on Claude's access to the artwork and editing tools. Fonts and third-party images are not included.
+
 ## Design workflow in 1.1
 
 [Design guide](social-media-studio/references/design.md) · [Master brief](social-media-studio/templates/master.md) · [Card planner](social-media-studio/templates/cards.csv)
