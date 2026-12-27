@@ -1,0 +1,10 @@
+{
+  "name": "social-media-studio-market",
+  "description": "Social media design and bilingual campaign tools for Claude Code.",
+  "owner": {"name": "MuhammedAshrafo8o"},
+  "plugins": [{
+    "name": "social-media-studio",
+    "source": "./social-media-studio",
+    "description": "Bilingual Arabic and English social media design and campaign planning."
+  }]
+}
