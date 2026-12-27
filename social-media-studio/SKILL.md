@@ -14,6 +14,7 @@ Match the size of the response to the request. For a caption deliver the caption
 5. Apply references/review.md before handoff. Distinguish draft, checked and client-approved work. Deliver links to files, final copy separated from production notes, material assumptions and outstanding checks. Only publish, schedule, contact people or spend money with explicit authorization covering that action and account.
 
 ## Routing
+- For designed posts, reusable layouts and carousels read references/design.md before production. Use templates/master.md for recurring series, templates/cards.csv for sequences and scripts/proof.py for offline PNG review. For bilingual visuals also read references/channels.md.
 - Research, planning, calendars, experiments and reporting → references/strategy.md and templates/calendar.csv.
 - Writing, localization, placement adaptation and short video → references/channels.md.
 - Visuals, image prompts, editable designs and export → references/production.md and scripts/render.py.

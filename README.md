@@ -30,6 +30,18 @@ Fictional Clay Club demonstration • [Arabic HTML](examples/ar.html) · [Englis
 - Strategy, creative direction, RTL typography, short video planning, performance reporting and quality checks
 - Optional [HTML to PNG exporter](social-media-studio/references/production.md) requiring Python, Playwright and a compatible browser. Canva, Figma, image and video production depend on available tools.
 
+## Design workflow in 1.1
+
+[Design guide](social-media-studio/references/design.md) · [Master brief](social-media-studio/templates/master.md) · [Card planner](social-media-studio/templates/cards.csv)
+
+Try “Design a four-card beginner pottery carousel in Arabic and English. Show how clay becomes a bowl. Give me editable layouts, localized alt text and a preview for each language.”
+
+Run `python social-media-studio/scripts/proof.py preview.html examples/ar.png examples/en.png` from this repository to compare the sample posts offline. Open the HTML and select an image for full size. The file embeds a copy of every image. Keep private work out of public repositories.
+
+### Design research
+
+The visual concept exercise draws on [Anthropic Canvas Design](https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md). The reusable layout approach was informed by [Design and Templates](https://github.com/social-media-skills/skills/blob/main/skills/design-and-templates/SKILL.md). The editable card sequence and review workflow were inspired by [moihars Carousel](https://github.com/moihars/carousel-skill/blob/main/SKILL.md). These are references only. No additional skills are required.
+
 ## Development
 
 Edit [SKILL.md](social-media-studio/SKILL.md) and related files inside social-media-studio. Run `python package_skill.py` from the repository root with Python 3.10+. Test a bilingual post and a reporting request before tagging a release. Push a new version tag such as `v1.0.1` to publish a ZIP through GitHub Actions. Use a new tag for each release.
